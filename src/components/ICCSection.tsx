@@ -10,10 +10,10 @@ interface Stat {
 }
 
 const stats: Stat[] = [
-  { value: 9500, suffix: "+", label: "Participants" },
+  { value: 9600, suffix: "+", label: "Participants" },
   { value: 55, suffix: "+", label: "International Teams" },
-  { value: 1000000, prefix: "₹", label: "Prize", compact: { value: 10, suffix: " Lakh" } },
-  { value: 650, suffix: "+", label: "Institutes" },
+  { value: 500000, prefix: "₹", label: "Prize", compact: { value: 10, suffix: " Lakh" } },
+  { value: 800, suffix: "+", label: "Institutes" },
 ];
 
 const formatStat = (value: number, prefix = "", suffix = "") =>
