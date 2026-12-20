@@ -117,7 +117,7 @@ const timeline: TimelineEntry[] = [
   {
     title: "REDEFINING EXCELLENCE",
     year: "2026",
-    copy: "9,500+ registrations and a ₹5L prize pool - ICC 2026 marks another milestone in its journey as Asia's largest case competition.",
+    copy: "9,600+ registrations and a ₹5L prize pool - ICC 2026 marks another milestone in its journey as Asia's largest case competition.",
   },
 ];
 
